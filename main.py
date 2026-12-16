@@ -12,7 +12,7 @@ import os
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init() 
-newsapi = os.getenv("NEWS_API_KEY")
+newsapi = os.getenv("your key")
 
 def speak_old(text):
     engine.say(text)
@@ -39,7 +39,7 @@ def speak(text):
     os.remove("temp.mp3") 
 
 def aiProcess(command):
-    client = OpenAI()
+    client = OpenAI(your key)
 
     completion = client.chat.completions.create(
     model="gpt-3.5-turbo",
